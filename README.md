@@ -16,7 +16,7 @@ No game executable or database modifications are required.
 
 ### Custom In-Game Version Text
 
-![Madden NFL 08 custom version text](screenshots/madden.png)
+![Madden NFL 08 custom version text](screenshots/madden.jpg)
 
 
 ## Downloads
