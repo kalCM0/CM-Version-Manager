@@ -8,6 +8,17 @@ CM Version Manager is a standalone utility for decoding and creating custom `ver
 
 No game executable or database modifications are required.
 
+## Screenshots
+
+### CM Version Manager v1.1
+
+![CM Version Manager interface](screenshots/manager.png)
+
+### Custom In-Game Version Text
+
+![Madden NFL 08 custom version text](screenshots/madden.png)
+
+
 ## Downloads
 
 [Download CM Version Manager — Latest Release](../../releases/latest)
