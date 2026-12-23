@@ -1,0 +1,75 @@
+============================================================
+                  CM VERSION MANAGER
+                       CHANGELOG
+============================================================
+
+Developer : kalCM
+
+------------------------------------------------------------
+VERSION 1.1
+December 23, 2026
+------------------------------------------------------------
+
+[ADDED]
+
+  + Standalone Windows executable with bundled dependencies.
+  + Live version text character counter.
+  + Dynamic Export button availability.
+  + Optional support for non-standard database filenames.
+  + Empty database file validation.
+  + Copy XOR key to clipboard.
+  + Right-click context menu:
+      - Cut
+      - Copy
+      - Paste
+      - Select All
+  + Independent file-dialog directory memory per session.
+  + Custom VER application icon.
+
+[IMPROVED]
+
+  * Redesigned graphical interface using CustomTkinter.
+  * Modern dark appearance and rounded interface elements.
+  * Improved printable ASCII input validation.
+  * Improved database selection and error handling.
+  * Improved interface layout and readability.
+  * Improved source code organization and documentation.
+  * Updated user documentation.
+  * Simplified installation for Windows users.
+
+[VALIDATED]
+
+  * Confirmed 31-character in-game display limit.
+  * Verified encoding and decoding round-trip functionality.
+  * Verified compatibility with tested original and
+    modified Madden NFL 08 databases.
+  * Verified export overwrite protection.
+  * Verified standalone executable functionality.
+
+------------------------------------------------------------
+VERSION 0.1
+December 2026
+------------------------------------------------------------
+
+Initial development version.
+
+[ADDED]
+
+  + Reverse-engineered Madden NFL 08 ver.dat encoding.
+  + Database-specific CRC32 key calculation.
+  + Repeating four-byte XOR encoding and decoding.
+  + Basic Tkinter graphical interface.
+  + DB_TEMPLATES.dat file selection.
+  + Existing ver.dat decoding.
+  + Custom version text encoding.
+  + Safe export to a staging directory.
+  + Printable ASCII character restrictions.
+  + Conservative 31-byte version text limit.
+  + Protection against overwriting existing files.
+  + Python launch scripts.
+  + Initial user documentation.
+
+
+============================================================
+                       END OF CHANGELOG
+============================================================

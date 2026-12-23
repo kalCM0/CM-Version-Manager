@@ -1,0 +1,104 @@
+============================================================
+                  CM VERSION MANAGER v1.1
+                     BUILD INSTRUCTIONS
+============================================================
+
+Developer : kalCM
+Platform  : Windows
+
+
+------------------------------------------------------------
+1. DEVELOPMENT ENVIRONMENT
+------------------------------------------------------------
+
+Original build environment:
+
+    Python       : 3.14.10 (64-bit AMD64)
+    CustomTkinter: 6.0.0
+    PyInstaller  : 6.22.3
+
+Required source files:
+
+    manager.py
+    CMVER.ico
+    requirements.txt
+
+
+------------------------------------------------------------
+2. INSTALL DEPENDENCIES
+------------------------------------------------------------
+
+Open PowerShell in the source directory and run:
+
+    python -m pip install -r requirements.txt
+
+
+------------------------------------------------------------
+3. RUN FROM SOURCE
+------------------------------------------------------------
+
+    python manager.py
+
+Alternatively, double-click Launch_GUI.pyw.
+
+
+------------------------------------------------------------
+4. BUILD THE WINDOWS EXECUTABLE
+------------------------------------------------------------
+
+Close any running instances of CM Version Manager.
+
+Run the following command in PowerShell:
+
+    python -m PyInstaller --noconfirm --clean --onedir --windowed --name "CM Version Manager" --icon "CMVER.ico" --add-data "CMVER.ico:." --collect-all customtkinter manager.py
+
+The generated application will be located in:
+
+    dist\CM Version Manager\
+
+Expected application structure:
+
+    CM Version Manager\
+        CM Version Manager.exe
+        _internal\
+
+The entire application folder must be distributed.
+Do not distribute the executable by itself.
+
+
+------------------------------------------------------------
+5. VERIFY THE BUILD
+------------------------------------------------------------
+
+Before distributing a new build:
+
+    - Verify that the executable launches.
+    - Verify that the graphical interface loads correctly.
+    - Verify that the VER application icon is displayed.
+    - Verify database selection and XOR key calculation.
+    - Verify encoding and decoding functionality.
+    - Verify input validation and overwrite protection.
+    - Verify exported version text in Madden NFL 08.
+
+Testing on a Windows system without Python installed
+is recommended.
+
+
+------------------------------------------------------------
+6. TROUBLESHOOTING
+------------------------------------------------------------
+
+If PyInstaller encounters a permission error during a
+rebuild, close all running instances of the application
+and retry.
+
+If Windows Explorer displays an outdated application icon,
+Windows may be using a cached version of the previous icon.
+
+If the application icon is missing from the title bar,
+verify that CMVER.ico exists inside the _internal folder.
+
+
+============================================================
+                   END OF BUILD INSTRUCTIONS
+============================================================
